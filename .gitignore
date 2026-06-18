@@ -1,0 +1,10 @@
+# MARS MIPS simulator (third-party, download separately)
+Mars4_5.jar
+
+# Scratch / empty files
+j.txt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
